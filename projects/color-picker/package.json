@@ -1,6 +1,6 @@
 {
   "name": "@acrodata/color-picker",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "description": "Another beautiful color picker.",
   "publishConfig": {
     "access": "public"
@@ -27,7 +27,7 @@
     "@angular/forms": ">=17.0.0"
   },
   "dependencies": {
-    "@ctrl/tinycolor": "^4.2.0",
+    "@ctrl/tinycolor": "^4.3.0",
     "tslib": "^2.3.0"
   },
   "sideEffects": false
